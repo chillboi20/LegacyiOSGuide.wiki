@@ -1,0 +1,1 @@
+Jailbreaking is basically when you remove restrictions on your device using exploits in the operating system. By jailbreaking, you can install themes, sideload custom apps, and make changes to your system otherwise not possible unjailbroken
