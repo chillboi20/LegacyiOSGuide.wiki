@@ -1,4 +1,4 @@
-Installing apps requires the AppSync Unified tweak, and a way to install apps, whether it be from a .ipa file, or from an app store.
+Installing apps requires the AppSync Unified tweak, and a way to install apps, whether it be from a .ipa file, or from an app store. It's better to use this over sideloading with Sideloadly or AltServer, since the apps expire after 7 days, while AppSync can keep them indefinitely. 
 
 Installing AppSync
 
