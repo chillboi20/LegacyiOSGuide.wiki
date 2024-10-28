@@ -10,7 +10,7 @@ Installing .ipas using a PC
 
 You can install apps using a PC with a program, and .ipa files. There's a big archive of .ipas here: https://archive.org/details/iOSObscura
 
-* Windows, use iFunBox: https://www.i-funbox.com/en/index.html
+* If you're on Windows, use iFunBox: https://www.i-funbox.com/en/index.html. If that doesn't work, use AppManager: https://github.com/kawaiizenbo/AppManager
 * If you're on Mac or Linux, use Legacy iOS Kit: https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/How-To-Use
 
 Installing on-device
