@@ -1,4 +1,5 @@
-**TUBEFIXER IS DEAD, USE OTHER METHODS INSTEAD!**
+**TUBEFIXER IS DEAD, USE OTHER METHODS INSTEAD!** 
+_(wow, that rhymes!)_
 
 TubeRepair is easy to set up, and use. It supports the YouTube app from versions 1.0.0 to 2.0.0 (not the stock iOS Youtube app). However the servers may go down from time to time. You'll get a playback error if you watch a copyrighted video, so you'd have to view it in Safari, or use VerduraiOS to view them in HD. You also can't log in yet.
 
