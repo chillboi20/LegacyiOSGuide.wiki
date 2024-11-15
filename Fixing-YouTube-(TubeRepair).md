@@ -7,7 +7,9 @@ TubeRepair is easy to set up, and use. It supports the YouTube app from versions
 
 Problems
 
-The servers may go down from time to time. You'll get a playback error if you watch a copyrighted video, so you'd have to view it in Safari, or use VerduraiOS to view them in HD. You also can't log in yet.
+* The servers may go down from time to time.
+* You'll get a playback error if you watch a copyrighted video, so you'd have to view it in Safari, or use VerduraiOS to view them in HD. * You can't log in yet.
+* The app crashes if you try to search on iOS 8-10
 
 Step 1.
 
