@@ -9,18 +9,21 @@ Problems
 
 The servers may go down from time to time. You'll get a playback error if you watch a copyrighted video, so you'd have to view it in Safari, or use VerduraiOS to view them in HD. You also can't log in yet.
 
+Step 1.
 
-Step 1. 
+Install ISRG Root X1 certificate from http://tlsroot.litten in Safari
+
+Step 2. 
 
 Install the YouTube app by searching and installing it from the iOS Obscura Locator Website (http://iphoneosobscura.litten.ca), or Veteris (http://yzu.moe/dev) 
 
 NOTE: YouTube 1.3.0 doesn't have iPad screen support, so use any other version.
 
-Step 2.
+Step 3.
 
 Install TubeRepair from the repo http://cydia.skyglow.es (if you can't add the repo, install certificates)
 
-Step 3.
+Step 4.
 
 Go into Settings, then set the custom URL to http://tuberepair.uptimetrackers.com/ in the TubeRepair settings. You can add "360" or "1080" at the end of the URL to specify the quality.
 
