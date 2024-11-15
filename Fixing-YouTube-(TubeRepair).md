@@ -3,11 +3,11 @@ _(wow, that rhymes!)_
 
 
 
-TubeRepair is easy to set up, and use. It supports the YouTube app from versions 1.0.0 to 2.0.0 (not the stock iOS Youtube app), and fuly supports iOS 10 to iOS 4.3, plus 4.1 and 4.2.1 if you spoof the Info.plist, but only on ARMV7 devices (iPhone 3GS and 4, iPad 1, iPod touch 3 and 4)
+TubeRepair is easy to set up, and use. It supports the YouTube app from versions 1.0.0 to 2.0.0 (not the stock iOS Youtube app), and fuly supports iOS 10 to iOS 4.3, plus 4.1 and 4.2.1 if you spoof the Info.plist, but only on ARMV7 devices (iPhone 3GS and 4, iPad 1, iPod touch 3 and 4).
 
 Problems
 
- However, the servers may go down from time to time. You'll get a playback error if you watch a copyrighted video, so you'd have to view it in Safari, or use VerduraiOS to view them in HD. You also can't log in yet.
+The servers may go down from time to time. You'll get a playback error if you watch a copyrighted video, so you'd have to view it in Safari, or use VerduraiOS to view them in HD. You also can't log in yet.
 
 
 Step 1. 
