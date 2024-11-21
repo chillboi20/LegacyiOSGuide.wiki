@@ -8,7 +8,8 @@ TubeRepair is easy to set up, and use. It supports the YouTube app from versions
 Problems
 
 * The servers may go down from time to time.
-* You'll get a playback error if you watch a copyrighted video, so you'd have to view it in Safari, or use VerduraiOS to view them in HD. * You can't log in yet.
+* You'll get a playback error if you watch a copyrighted video, so you'd have to view it in Safari.
+* You can't log in yet.
 
 Step 1.
 
@@ -33,11 +34,11 @@ You can also host a TubeRepair instance yourself
 
 
 Credits:
-Litten
-Requis
-Kevinf100
-Bag.xml
-Savefade
+Litten,
+Requis,
+Kevinf100,
+Bag.xml,
+Savefade,
 Kendoodoo (et al.)
 
 
