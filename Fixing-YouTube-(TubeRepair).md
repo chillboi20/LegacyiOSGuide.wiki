@@ -16,13 +16,14 @@ Install ISRG Root X1 certificate from http://tlsroot.litten in Safari
 
 Step 2. 
 
-Install the YouTube app by searching and installing it from the iOS Obscura Locator Website (http://iphoneosobscura.litten.ca), or Veteris (http://yzu.moe/dev) 
+Make sure you have AppSync installed first. If you don't, follow this guide.
+Install the YouTube app using Veteris or the iOS Obscura Locator (http://iphoneosobscura.litten.ca), or sideload the .ipa
 
 NOTE: YouTube 1.3.0 doesn't have iPad screen support, so use any other version.
 
 Step 3.
 
-Install TubeRepair from the repo http://cydia.skyglow.es (if you can't add the repo, install certificates)
+Install TubeRepair from the repo http://cydia.skyglow.es
 
 Step 4.
 
