@@ -13,7 +13,7 @@ Problems
 
 Step 1.
 
-Install ISRG Root X1 certificate from http://tlsroot.litten in Safari
+Install ISRG Root X1 certificate from http://tlsroot.litten.ca in Safari
 
 Step 2. 
 
