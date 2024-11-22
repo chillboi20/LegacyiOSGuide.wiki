@@ -30,8 +30,9 @@ Step 4.
 
 Go into Settings, then set the custom URL to http://tuberepair.uptimetrackers.com/ in the TubeRepair settings. You can add "360" or "1080" at the end of the URL to specify the quality. There is also an experimental server http://testtuberepair.uptimetrackers.com/
 
-You can also host a TubeRepair instance yourself 
-
+You can also host a TubeRepair instance yourself, here are some resources:
+https://github.com/kevinf100/tuberepair.uptimetrackers.com
+https://github.com/kendoodoo/tuberepair-python
 
 Credits:
 Litten,
