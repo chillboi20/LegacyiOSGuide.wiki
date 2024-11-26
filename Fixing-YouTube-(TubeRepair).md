@@ -3,8 +3,7 @@ _(wow, that rhymes!)_
 
 
 
-TubeRepair is easy to set up, and use. It supports the YouTube app from versions 1.0.0 to 2.0.0 (not the stock iOS YouTube app), and fully supports iOS 10 to iOS 4.3, plus partial support 4.1 and 4.2.1 if you spoof the Info.plist, but only on ARMV7 devices (iPhone 3GS and 4, iPad 1, iPod touch 3 and 4).
-
+TubeRepair is easy to set up, and use. It supports the YouTube app from versions 1.0.0 to 2.0.0 (not the stock iOS YouTube app), and fully supports iOS 10 to iOS 4.3.
 Problems
 
 * The servers may go down from time to time.
