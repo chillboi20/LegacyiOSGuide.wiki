@@ -1,4 +1,4 @@
-**TUBEFIXER IS DEAD*, USE OTHER METHODS INSTEAD!** 
+**TUBEFIXER IS DEAD, USE OTHER METHODS INSTEAD!†** 
 _(wow, that rhymes!)_
 
 
@@ -33,7 +33,7 @@ You can also host a TubeRepair instance yourself, here are some resources:
 https://github.com/kevinf100/tuberepair.uptimetrackers.com
 https://github.com/kendoodoo/tuberepair-python
 
-*Tubefixer isn't really dead, just really broken. If you have both Tuberepair and Tubefixer installed at the same time, the classic YouTube app will work, but the official YouTube app will break. Also, there are some videos you can't watch with this method.
+†Tubefixer isn't really dead, just really broken. If you have both Tuberepair and Tubefixer installed at the same time, the classic YouTube app will work, but the official YouTube app will break. Also, there are some videos you can't watch with this method.
 
 Credits:
 Litten,
