@@ -17,7 +17,7 @@ Install ISRG Root X1 certificate from http://tlsroot.litten.ca in Safari
 Step 2. 
 
 Make sure you have AppSync installed first. If you don't, follow this [guide](https://github.com/chillboi20/LegacyiOSGuide/wiki/Installing-Apps-(AppSync)).
-Install the YouTube app using Veteris or the iOS Obscura Locator (http://iphoneosobscura.litten.ca), or sideload the .ipa
+Install the YouTube app using Veteris or the iOS Obscura Locator (http://iphoneosobscura.litten.ca), or sideload the .ipa. I recommend to get YouTube version 1.2.1
 
 NOTE: YouTube 1.3.0 doesn't have iPad screen support, so use any other version.
 
